@@ -31,6 +31,3 @@ Ou, se quiser rodar direto sem compilar:
 
 npx ts-node src/index.ts
 
-
-package.json
-README.md
